@@ -10,8 +10,14 @@
   },
   "include": [
     "**/*.ts",
+    "**/*.js",
     "**/*.tsx",
     ".expo/types/**/*.ts",
-    "expo-env.d.ts"
+    "expo-env.d.ts",
+    "app/index.jsx",
+    "app/_layout.jsx",
+    "components/Header.jsx",
+    "components/Button.jsx",
+    "components/Loader.jsx"
   ]
 }
